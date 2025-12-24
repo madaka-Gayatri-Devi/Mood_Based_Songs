@@ -1,0 +1,151 @@
+/* Light Theme */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #6a11cb, #ff61d2);
+    margin: 0;
+    padding: 30px 0;
+    color: white;
+    transition: 0.4s ease;
+}
+
+/* Dark Mode */
+.dark-mode {
+    background: linear-gradient(135deg, #000428, #004e92);
+    color: #f4f4f4;
+}
+
+/* Title */
+.title {
+    font-size: 48px;
+    margin-bottom: 20px;
+    text-shadow: 0px 0px 15px white;
+}
+
+/* Search Bar */
+#searchBar {
+    width: 60%;
+    padding: 12px;
+    font-size: 19px;
+    border-radius: 12px;
+    border: none;
+    margin-bottom: 25px;
+    outline: none;
+}
+
+/* Mood Button Container */
+.mood-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Card-style Buttons */
+button {
+    padding: 18px 26px;
+    font-size: 18px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    background: rgba(255,255,255,0.85);
+    color: #333;
+    transition: 0.3s ease;
+    box-shadow: 0px 4px 15px rgba(255,255,255,0.5);
+}
+
+/* Hover Glow */
+button:hover {
+    transform: scale(1.12);
+    background: #ffe6ff;
+    box-shadow: 0px 6px 20px white;
+}
+
+/* Custom Playlist Box */
+.custom-section {
+    margin-top: 40px;
+}
+
+.custom-section input {
+    width: 50%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 18px;
+}
+
+.custom-btn {
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    background: #ffe600;
+}
+
+.custom-btn:hover {
+    transform: scale(1.12);
+}
+
+/* Theme Toggle Switch */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 55px;
+    height: 28px;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    cursor: pointer;
+    background-color: #ccc;
+    transition: 0.4s;
+    border-radius: 34px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 22px;
+    width: 22px;
+    left: 4px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: #00ff99;
+}
+
+input:checked + .slider:before {
+    transform: translateX(26px);
+}
+
+/* Layout for the toggle */
+.theme-toggle {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    #searchBar, .custom-section input {
+        width: 80%;
+    }
+    button {
+        width: 85%;
+    }
+}

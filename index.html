@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mood Based Tunes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Theme Switch -->
+    <div class="theme-toggle">
+        <label class="switch">
+            <input type="checkbox" id="themeSwitch">
+            <span class="slider round"></span>
+        </label>
+        <p>Dark / Light Mode</p>
+    </div>
+
+    <h1 class="title">Mood Based Tunes 🎶</h1>
+
+    <!-- Search Bar -->
+    <input type="text" id="searchBar" placeholder="Search mood, actor, singer..." onkeyup="filterMoods()">
+
+    <!-- Mood Buttons -->
+    <div class="mood-container" id="moodList">
+
+        <!-- Mood Buttons -->
+        <button onclick="openTune('happy')">😊 Happy</button>
+        <button onclick="openTune('sad')">😢 Sad</button>
+        <button onclick="openTune('calm')">😌 Calm</button>
+        <button onclick="openTune('energetic')">🔥 Energetic</button>
+        <button onclick="openTune('love')">❤️ Love</button>
+        <button onclick="openTune('mass')">⚡ Mass</button>
+        <button onclick="openTune('beat')">🥁 Beat</button>
+        <button onclick="openTune('retro')">📻 Retro Hits</button>
+        <button onclick="openTune('trending')">📈 Trending</button>
+
+        <!-- New Mood Types -->
+        <button onclick="openTune('bgm')">🎧 Trendy BGMs</button>
+        <button onclick="openTune('dj')">🎛️ DJ Songs</button>
+        <button onclick="openTune('devotional')">🙏 Devotional</button>
+        <button onclick="openTune('breakup')">💔 Breakup</button>
+        <button onclick="openTune('friendship')">🤝 Friendship</button>
+        <button onclick="openTune('mother')">👩 Mother Songs</button>
+
+        <!-- Actors -->
+        <button onclick="openTune('vijay')">⭐ Vijay Hits</button>
+        <button onclick="openTune('allu')">💥 Allu Arjun Hits</button>
+        <button onclick="openTune('charan')">🔥 Ram Charan Hits</button>
+        <button onclick="openTune('ntr')">🐅 Jr NTR Hits</button>
+        <button onclick="openTune('nani')">🎬 Nani Hits</button>
+        <button onclick="openTune('surya')">⚡ Surya Hits</button>
+        <button onclick="openTune('dhanush')">🎵 Dhanush Hits</button>
+        <button onclick="openTune('yash')">🦁 Yash Hits</button>
+        <button onclick="openTune('prabhas')">💥 Prabhas Hits</button>
+
+        <!-- Singers -->
+        <button onclick="openTune('sid')">🎤 Sid Sriram Hits</button>
+        <button onclick="openTune('anirudh')">🎧 Anirudh Hits</button>
+        <button onclick="openTune('spb')">🎙️ SPB Hits</button>
+        <button onclick="openTune('karthik')">🎶 Karthik Hits</button>
+        <button onclick="openTune('shreya')">🌸 Shreya Ghoshal Hits</button>
+
+    </div>
+
+    <!-- Custom Playlist Section -->
+    <div class="custom-section">
+        <h2>Add Your Own Playlist 🎧</h2>
+        <input type="text" id="customLink" placeholder="Paste YouTube link">
+        <button class="custom-btn" onclick="openCustom()">Play My Playlist</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
